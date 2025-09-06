@@ -1,0 +1,47 @@
+# ------------------------
+# Python cache / artifacts
+# ------------------------
+__pycache__/
+*.py[cod]
+
+# ------------------------
+# Virtual environments
+# ------------------------
+venv/
+.env
+.env.*
+
+# ------------------------
+# Data / ML artifacts
+# ------------------------
+# project-level data folder (if created)
+data/
+# package-level data folder (you already have this)
+src/mlops_demo/data/
+# MLflow runs
+mlruns/
+# databases & tables
+*.db
+*.sqlite
+# parquet files
+*.parquet
+
+# ------------------------
+# Logs
+# ------------------------
+*.log
+
+# ------------------------
+# IDE / OS junk
+# ------------------------
+.DS_Store
+.vscode/
+.idea/
+
+# ------------------------
+# Packaging / build
+# ------------------------
+*.egg-info/
+dist/
+build/
+
